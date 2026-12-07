@@ -1,0 +1,192 @@
+{
+  "version": "1.0.0",
+  "verified_at_utc": "2026-10-06T22:10:04.231993+00:00",
+  "environment": {
+    "recorded_at_utc": "2026-10-06T22:03:42.733220+00:00",
+    "windows_release": {
+      "DisplayVersion": "25H2",
+      "CurrentBuild": "26200",
+      "UBR": 9168,
+      "cpu_model": "13th Gen Intel(R) Core(TM) i9-13980HX"
+    },
+    "python": "3.10.11",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_processors": 32,
+    "packages": {
+      "numpy": {
+        "expected": "2.2.6",
+        "installed": "2.2.6",
+        "matches": true
+      },
+      "scipy": {
+        "expected": "1.15.3",
+        "installed": "1.15.3",
+        "matches": true
+      },
+      "matplotlib": {
+        "expected": "3.10.8",
+        "installed": "3.10.8",
+        "matches": true
+      },
+      "pillow": {
+        "expected": "11.3.0",
+        "installed": "11.3.0",
+        "matches": true
+      },
+      "contourpy": {
+        "expected": "1.3.2",
+        "installed": "1.3.2",
+        "matches": true
+      },
+      "cycler": {
+        "expected": "0.12.1",
+        "installed": "0.12.1",
+        "matches": true
+      },
+      "fonttools": {
+        "expected": "4.61.1",
+        "installed": "4.61.1",
+        "matches": true
+      },
+      "kiwisolver": {
+        "expected": "1.4.9",
+        "installed": "1.4.9",
+        "matches": true
+      },
+      "packaging": {
+        "expected": "26.0",
+        "installed": "26.0",
+        "matches": true
+      },
+      "pyparsing": {
+        "expected": "3.2.0",
+        "installed": "3.2.0",
+        "matches": true
+      },
+      "python-dateutil": {
+        "expected": "2.9.0.post0",
+        "installed": "2.9.0.post0",
+        "matches": true
+      },
+      "six": {
+        "expected": "1.17.0",
+        "installed": "1.17.0",
+        "matches": true
+      }
+    },
+    "thread_controls": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    },
+    "timing_conditions": "Power, background workload and thermal conditions are not controlled by this utility."
+  },
+  "tests_by_assessment": {
+    "Assessment_02": 14,
+    "Assessment_03": 6,
+    "Assessment_04": 8,
+    "Assessment_05": 11,
+    "Assessment_06": 12,
+    "Assessment_07": 12,
+    "Assessment_08": 12,
+    "Assessment_09": 13,
+    "Assessment_10": 13,
+    "Assessment_11": 12
+  },
+  "assessment_tests": 113,
+  "utility_tests": 4,
+  "clean_virtual_environment": true,
+  "pinned_dependencies_match": true,
+  "relocated_path_includes_spaces": true,
+  "original_workspace_access_blocked_by_python_audit_hook": true,
+  "source_files_equal_to_tested_copy": true,
+  "upstream_python_files_unchanged": 67,
+  "historical_json_numeric_structure_preserved": 250,
+  "smoke": {
+    "repetitions": 1,
+    "all_assessments_passed": true,
+    "finished_at_utc": "2026-10-06T22:03:33.307673+00:00",
+    "comparisons": {
+      "03": {
+        "assessment": 3,
+        "records": 144,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "04": {
+        "assessment": 4,
+        "records": 288,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "05": {
+        "assessment": 5,
+        "records": 432,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "06": {
+        "assessment": 6,
+        "records": 288,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "07": {
+        "assessment": 7,
+        "records": 384,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "08": {
+        "assessment": 8,
+        "records": 400,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "09": {
+        "assessment": 9,
+        "records": 480,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "10": {
+        "assessment": 10,
+        "records": 576,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "11": {
+        "assessment": 11,
+        "diagnostic_records": 224,
+        "all_deterministic_outputs_match": true,
+        "timings_compared": false
+      }
+    }
+  },
+  "paper": {
+    "repetitions": 7,
+    "measured_primary_searches": 4032,
+    "diagnostic_searches": 896,
+    "finished_at_utc": "2026-10-06T22:09:57.398106+00:00",
+    "comparisons": {
+      "10": {
+        "assessment": 10,
+        "records": 576,
+        "work_and_costs_match": true,
+        "timings_compared": false
+      },
+      "11": {
+        "assessment": 11,
+        "diagnostic_records": 224,
+        "all_deterministic_outputs_match": true,
+        "timings_compared": false
+      }
+    }
+  },
+  "timing_equality_claimed": false,
+  "other_operating_systems_tested": false
+}

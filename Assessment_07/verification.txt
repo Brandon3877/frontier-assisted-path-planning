@@ -1,0 +1,17 @@
+test_all_policies_match_oracle_on_random_weighted_graphs (test_search.SearchTests) ... ok
+test_disconnected_skips_frontier_consultations (test_search.SearchTests) ... ok
+test_first_connection_is_not_termination (test_search.SearchTests) ... ok
+test_including_root_collapses_geometric_estimate (test_search.SearchTests) ... ok
+test_periodic_expansion_order_is_endpoint_prefix (test_search.SearchTests) ... ok
+test_proposed_numbers (test_search.SearchTests) ... ok
+test_same_endpoint (test_search.SearchTests) ... ok
+test_stock_map_modes_agree (test_search.SearchTests) ... ok
+test_edge_consistency_and_weighted_graph_oracle (test_octile.OctileTests) ... ok
+test_formula_matches_empty_grid_moves (test_octile.OctileTests) ... ok
+test_identical_endpoint_for_each_policy (test_octile.OctileTests) ... ok
+test_octile_frontier_predicates_at_boundaries (test_octile.OctileTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.063s
+
+OK

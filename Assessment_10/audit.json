@@ -1,0 +1,22 @@
+{
+  "source_hashes_match": true,
+  "protocol_hash_matches": true,
+  "frozen_cases_hash_matches": true,
+  "pre_oracle_cases_match": true,
+  "no_layout_duplicates_prior_suite": true,
+  "raw_records_reconciled": 4032,
+  "case_medians_reconciled": 576,
+  "aggregates_reconciled": 40,
+  "geometry_accounting": true,
+  "frontier_diagnosis": {
+    "reachable": 61,
+    "blocked": 11,
+    "reachable_stopping_at_first_route": 41,
+    "reachable_with_consultations": 20,
+    "successful_frontier_stops": 0,
+    "consultation_count": 27,
+    "rejected_consultations": 27,
+    "witness_hits": 0,
+    "expansions_saved_against_octile": 0
+  }
+}

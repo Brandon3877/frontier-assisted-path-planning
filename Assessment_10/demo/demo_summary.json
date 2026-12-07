@@ -1,0 +1,20 @@
+{
+  "on_demand_checks": {
+    "status": "validated_b_spline",
+    "grid_cost_m": 71.21320343559638,
+    "preparation_ms": 15.162499999860302,
+    "smoothing_validation_ms": 8.855899999616668,
+    "planning_and_validation_ms": 52.699600004416425,
+    "total_wall_ms": 67.90410000394331,
+    "search_ms": 43.82039999472909
+  },
+  "cached_connections": {
+    "status": "validated_b_spline",
+    "grid_cost_m": 71.21320343559638,
+    "preparation_ms": 109.65249999571824,
+    "smoothing_validation_ms": 8.746100000280421,
+    "planning_and_validation_ms": 10.566800003289245,
+    "total_wall_ms": 120.30290000257082,
+    "search_ms": 1.8018999980995432
+  }
+}

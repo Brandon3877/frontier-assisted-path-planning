@@ -1,0 +1,7 @@
+{
+  "source_hashes_match": true,
+  "plan_hash_matches": true,
+  "raw_records_reconciled": 3360,
+  "historical_coordinate_records_match": 208,
+  "geometry_accounting": true
+}

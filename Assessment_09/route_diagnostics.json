@@ -1,0 +1,46 @@
+[
+  {
+    "case": "open_1",
+    "policy": "O_coordinate",
+    "first_discoveries": 208,
+    "improvements_to_discovered": 15,
+    "first_route_cost": 48.2842712474619,
+    "final_cost": 48.284271247461874,
+    "expansions": 92,
+    "first_route_expansion": 92,
+    "geometry_checks": 223
+  },
+  {
+    "case": "open_1",
+    "policy": "O_higher_g",
+    "first_discoveries": 336,
+    "improvements_to_discovered": 30,
+    "first_route_cost": 49.94112549695429,
+    "final_cost": 48.28427124746188,
+    "expansions": 107,
+    "first_route_expansion": 55,
+    "geometry_checks": 363
+  },
+  {
+    "case": "repository_1",
+    "policy": "O_coordinate",
+    "first_discoveries": 536,
+    "improvements_to_discovered": 175,
+    "first_route_cost": 71.21320343559643,
+    "final_cost": 71.21320343559638,
+    "expansions": 496,
+    "first_route_expansion": 352,
+    "geometry_checks": 635
+  },
+  {
+    "case": "repository_1",
+    "policy": "O_higher_g",
+    "first_discoveries": 535,
+    "improvements_to_discovered": 299,
+    "first_route_cost": 71.21320343559643,
+    "final_cost": 71.21320343559638,
+    "expansions": 496,
+    "first_route_expansion": 352,
+    "geometry_checks": 730
+  }
+]

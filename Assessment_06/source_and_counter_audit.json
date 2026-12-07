@@ -1,0 +1,7 @@
+{
+  "source_and_plan_hashes_match": true,
+  "prior_assessment_control_agreements": 144,
+  "mode_and_order_specific_counters_match_raw": true,
+  "cache_accounting_identities_pass": true,
+  "measured_runs": 2016
+}

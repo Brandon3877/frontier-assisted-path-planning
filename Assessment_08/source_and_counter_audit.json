@@ -1,0 +1,8 @@
+{
+  "measured_sources_and_plan_intact": true,
+  "raw_counters_agree": true,
+  "prior_control_records_agree": 144,
+  "measured_runs": 2800,
+  "scenario_count": 40,
+  "new_scenarios": 16
+}

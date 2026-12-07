@@ -1,0 +1,16 @@
+test_all_policies_match_oracle_on_random_weighted_graphs (test_search.SearchTests) ... ok
+test_disconnected_skips_frontier_consultations (test_search.SearchTests) ... ok
+test_first_connection_is_not_termination (test_search.SearchTests) ... ok
+test_including_root_collapses_geometric_estimate (test_search.SearchTests) ... ok
+test_periodic_expansion_order_is_endpoint_prefix (test_search.SearchTests) ... ok
+test_proposed_numbers (test_search.SearchTests) ... ok
+test_same_endpoint (test_search.SearchTests) ... ok
+test_stock_map_modes_agree (test_search.SearchTests) ... ok
+test_equal_search_and_consultation_traces (test_checks.CheckTests) ... ok
+test_random_snapshots_and_threshold_boundaries (test_checks.CheckTests) ... ok
+test_witness_membership_cost_and_incumbent_are_refreshed (test_checks.CheckTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.547s
+
+OK

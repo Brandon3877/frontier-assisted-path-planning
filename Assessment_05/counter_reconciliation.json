@@ -1,0 +1,1734 @@
+{
+  "source_sha256": "c6312b884d7ca1ad35b5f2c72f79ae39bd2129cba3610d70663bbe08f6ddd9ab",
+  "corrections": [
+    {
+      "case": "open_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2208
+    },
+    {
+      "case": "open_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 276
+    },
+    {
+      "case": "open_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2208
+    },
+    {
+      "case": "open_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2140
+    },
+    {
+      "case": "open_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2146
+    },
+    {
+      "case": "open_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "open_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 158
+    },
+    {
+      "case": "repository_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1199
+    },
+    {
+      "case": "repository_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1125
+    },
+    {
+      "case": "repository_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1199
+    },
+    {
+      "case": "repository_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1113
+    },
+    {
+      "case": "repository_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1113
+    },
+    {
+      "case": "repository_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1113
+    },
+    {
+      "case": "repository_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1113
+    },
+    {
+      "case": "repository_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1120
+    },
+    {
+      "case": "repository_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1120
+    },
+    {
+      "case": "repository_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1120
+    },
+    {
+      "case": "repository_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1120
+    },
+    {
+      "case": "repository_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1038
+    },
+    {
+      "case": "repository_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 860
+    },
+    {
+      "case": "repository_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 860
+    },
+    {
+      "case": "repository_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 860
+    },
+    {
+      "case": "repository_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 860
+    },
+    {
+      "case": "repository_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 881
+    },
+    {
+      "case": "repository_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 881
+    },
+    {
+      "case": "repository_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 881
+    },
+    {
+      "case": "repository_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 881
+    },
+    {
+      "case": "repository_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1198
+    },
+    {
+      "case": "repository_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1033
+    },
+    {
+      "case": "repository_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1033
+    },
+    {
+      "case": "repository_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1033
+    },
+    {
+      "case": "repository_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1033
+    },
+    {
+      "case": "repository_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1107
+    },
+    {
+      "case": "repository_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1107
+    },
+    {
+      "case": "repository_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1107
+    },
+    {
+      "case": "repository_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1107
+    },
+    {
+      "case": "top_passage_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1701
+    },
+    {
+      "case": "top_passage_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1622
+    },
+    {
+      "case": "top_passage_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2399
+    },
+    {
+      "case": "top_passage_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2182
+    },
+    {
+      "case": "top_passage_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1705
+    },
+    {
+      "case": "top_passage_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1626
+    },
+    {
+      "case": "top_passage_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2313
+    },
+    {
+      "case": "top_passage_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "top_passage_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2148
+    },
+    {
+      "case": "two_passages_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1840
+    },
+    {
+      "case": "two_passages_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2454
+    },
+    {
+      "case": "two_passages_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2280
+    },
+    {
+      "case": "two_passages_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1840
+    },
+    {
+      "case": "two_passages_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1680
+    },
+    {
+      "case": "two_passages_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "two_passages_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 144
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1982
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1894
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1894
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1894
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1894
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1944
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1944
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1944
+    },
+    {
+      "case": "alternating_walls_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1944
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1982
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1908
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1908
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1908
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1908
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1948
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1948
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1948
+    },
+    {
+      "case": "alternating_walls_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1948
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1536
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1398
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1398
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1398
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1398
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1441
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1441
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1441
+    },
+    {
+      "case": "alternating_walls_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1441
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1905
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1531
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1531
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1531
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1531
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1592
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1592
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1592
+    },
+    {
+      "case": "alternating_walls_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 1592
+    },
+    {
+      "case": "blocked_1",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_1",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_2",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_3",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "endpoint",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "scores_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "bound_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "early_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "witness_1",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "scores_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "bound_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "early_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    },
+    {
+      "case": "blocked_4",
+      "method": "witness_32",
+      "mode": "on_demand_checks",
+      "field": "geometry_checks",
+      "old": 0,
+      "measured": 2470
+    }
+  ],
+  "raw_measurements_unchanged": true
+}

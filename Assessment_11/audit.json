@@ -1,0 +1,9 @@
+{
+  "source_and_protocol_hashes_match": true,
+  "input_hashes_match": true,
+  "frozen_candidate_unchanged": true,
+  "upstream_unchanged": true,
+  "case_mode_records_reconciled": 224,
+  "aggregate_groups_reconciled": 5,
+  "earliest_events_match_every_expansion": true
+}

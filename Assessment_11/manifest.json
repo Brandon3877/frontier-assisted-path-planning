@@ -1,0 +1,1904 @@
+{
+  "date": "2026-09-28",
+  "protocol": "earliest_stopping_v1",
+  "source_sha256": {
+    "search_core.py": "6495f3ad89cefac9a4342cfe6989af723d52ca4fe3dc118a0d9f19f5cfb5411d",
+    "diagnostic.py": "de18ea2f5f398ccb7d23d536eee403917462d504445b7d3f4fd05fd749640599",
+    "run_diagnostic.py": "a54bf392db4648bc07601bb05c61a7d2020eabfea2ccfe0f1b4328b3a8eee7c8",
+    "circle_planner.py": "7a8d326e59524f8cc2543e4b59152240eda1b83a158c271812de8636705ad656",
+    "frontier_check.py": "86ba614804101838bc59e3e04b591c4e5ed276372010566846b8f50068cc96cd",
+    "distance_metric.py": "e1cf90cb41ec60a55bd9e6e82b5768e074bce029ead4c5306ff487c36ee2f792",
+    "schedule.py": "dcfe21a7153b44788455d9c78bd0def8380f1a21a91bba5e35a08eba1067167d",
+    "test_diagnostic.py": "c6d7eb717ec24591dae35783ef2c084a658ea409a6307122b6c72f5e36c2eafb",
+    "test_search.py": "440114b54262ce5ae56555ad3e9d8976b3ddc15c844807ecfbf81f4579544310"
+  },
+  "plan_sha256": "5976cd23fcb25bf63fca4cd9e5d517d772b50448e27655ac3b7ae8b53d5e6b9a",
+  "frozen_candidate_sha256": {
+    "work\\optimized_hybrid\\audit_results.py": "6402477c238ae7d8c7c95e016f8319aedd9ce87a07b9869393d54d4ec6915aaf",
+    "work\\optimized_hybrid\\check_regression.py": "7828b8824a0de9ff280d89ac694a07f8ce4237cb28b07c20588d505e3c3329ba",
+    "work\\optimized_hybrid\\circle_planner.py": "7a8d326e59524f8cc2543e4b59152240eda1b83a158c271812de8636705ad656",
+    "work\\optimized_hybrid\\distance_metric.py": "e1cf90cb41ec60a55bd9e6e82b5768e074bce029ead4c5306ff487c36ee2f792",
+    "work\\optimized_hybrid\\frontier_check.py": "86ba614804101838bc59e3e04b591c4e5ed276372010566846b8f50068cc96cd",
+    "work\\optimized_hybrid\\policies.py": "6f6949d93b4fb3eb9e9f8bb452a767c8458714eca93ec4d5865f7fe3a0a9213c",
+    "work\\optimized_hybrid\\run_comparison.py": "1b1c50c431a24037cede74c7662843c93f93e6d2a40dc1be60b54d460194311b",
+    "work\\optimized_hybrid\\run_demo.py": "5c14f36747a90fb740a15eb326784c64ccc357cf182f33dda601a43dcb8ccf90",
+    "work\\optimized_hybrid\\safe_hybrid.py": "6c91fc1a8bf5fea7cf9b57c281eda059da3740d22d9341361b17ac276f5a843b",
+    "work\\optimized_hybrid\\schedule.py": "dcfe21a7153b44788455d9c78bd0def8380f1a21a91bba5e35a08eba1067167d",
+    "work\\optimized_hybrid\\search_core.py": "dbf5b06f5caf5049641ad1aff0afa7219b02dcfbcccfc66ccc1a1c9cd2cb7872",
+    "work\\optimized_hybrid\\test_integration.py": "90b15bf4a9ca3d3060719f11d216efc313dc10b0549e757ab7fa052fbe54a175",
+    "work\\optimized_hybrid\\test_search.py": "440114b54262ce5ae56555ad3e9d8976b3ddc15c844807ecfbf81f4579544310",
+    "work\\optimized_hybrid\\write_report.py": "d8bc1888f95002242d9e5544abeffd27df462dacd3e0a7e37efa665bc6e10567"
+  },
+  "upstream_python_sha256": {
+    "CurvesGenerator\\bezier_path.py": "3e64080ce4164830e80fa061369d395ff73478f1a052ce6f5841ebfb81a48fa7",
+    "CurvesGenerator\\bspline_curve.py": "9e220a457b531a69afb68783eb6fbf459754d7a5bbcb47d15a50b701a728ec6f",
+    "CurvesGenerator\\cubic_spline.py": "dcb484c273c39889305fd92dd4bc56275c85f1ee38a693eb32c7e333d8c79a1c",
+    "CurvesGenerator\\draw.py": "80d530ca668039aa6acc00ee6c09c8359ebaf0a6a56fadda74aaaab3f58912d0",
+    "CurvesGenerator\\dubins_path.py": "026fb1b154ec6a186ffe51cf3b68b55ba8b851ddbb20a37332c8e7e88d172688",
+    "CurvesGenerator\\quartic_polynomial.py": "0232411bbd428dbb441098c7a8feb75019368ca291e62b1e1ccc39f10bdf7695",
+    "CurvesGenerator\\quintic_polynomial.py": "688fe55a94e56cda7c635320faeaa0a6756bccf202a05331c71a9c2959bbed03",
+    "CurvesGenerator\\reeds_shepp.py": "d32dd1cf7ccbc3e6052efe066b156cf0052b3c3d9f45f90b3e4bc86e578319be",
+    "Sampling_based_Planning\\rrt_2D\\adaptively_informed_trees.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Sampling_based_Planning\\rrt_2D\\advanced_batch_informed_trees.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Sampling_based_Planning\\rrt_2D\\batch_informed_trees.py": "ef28089a2deec2c9e4e5306746a12c7507613685e17001482dd4a76522277290",
+    "Sampling_based_Planning\\rrt_2D\\dubins_rrt_star.py": "6ab9ade17547114314af03d1a7b6b0e12a96936a85137ae0f8c4abafc2a08b50",
+    "Sampling_based_Planning\\rrt_2D\\dynamic_rrt.py": "6ce2e5511297df3025c15c9dbf9b3ec60f3e7aa4f5e01c4b6cdef05f37dec7b9",
+    "Sampling_based_Planning\\rrt_2D\\env.py": "f71c4fb1c3e43932bc046f8b591e34c53e98df1aed919a6082269cd9c450ea78",
+    "Sampling_based_Planning\\rrt_2D\\extended_rrt.py": "51662479f1eccd9cd76e904286c150394fd62668449fdaf447037ce17eeaeba7",
+    "Sampling_based_Planning\\rrt_2D\\fast_marching_trees.py": "ef2d594838b53c0bc054dada44fa2a05553241f22836e172d6dfb522a4d020b6",
+    "Sampling_based_Planning\\rrt_2D\\informed_rrt_star.py": "e71de35d87c62be43a4fbae53af0e5615e6248ad95bf94450d28c48ebdbf43cf",
+    "Sampling_based_Planning\\rrt_2D\\plotting.py": "6b428ad4b5d276ec3dd654d73aee90bca1c7b79d29e015f4708a2b82112a563b",
+    "Sampling_based_Planning\\rrt_2D\\queue.py": "3f244ae00730e3d04e0e18834fdc375c7bb99fb58d87b6c40c7b3f95be0f28aa",
+    "Sampling_based_Planning\\rrt_2D\\rrt.py": "60b6a7494898968fa6fa156d9fd2b7e3a7501cc31bef6059cfc1f3d1eb7fd458",
+    "Sampling_based_Planning\\rrt_2D\\rrt_connect.py": "ec8f4c7195995b33e89e1d00e0b51a5e4f8d1e923dec9bb4afa5dd511864dc00",
+    "Sampling_based_Planning\\rrt_2D\\rrt_sharp.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Sampling_based_Planning\\rrt_2D\\rrt_star.py": "b6cd2da956ca4ad8ed6f97d056b5cf5225b0139ba49376e0724607a92b1de42e",
+    "Sampling_based_Planning\\rrt_2D\\rrt_star_smart.py": "710c20da5cd9e05ae876b3074db94a510089846c1129d814ee3ad0ded3d0c207",
+    "Sampling_based_Planning\\rrt_2D\\utils.py": "9a87942b7350ff3ba55151a6b9ea2a0389e13e205d9f9bf5ca14b7abd40e2ca7",
+    "Sampling_based_Planning\\rrt_3D\\ABIT_star3D.py": "2d24336f9e7a5f87fbc675a5204a869ee4a736fa86a2b9792092f1b75b7d21b1",
+    "Sampling_based_Planning\\rrt_3D\\BIT_star3D.py": "314cdd1e5c097d73c282b2c3ab68e18f0fc683ffc68e4b19d22fb2cc5b067b67",
+    "Sampling_based_Planning\\rrt_3D\\dynamic_rrt3D.py": "17e5fe24bdc59732f605801b74c4fac44093db6b52b254093a363576626ecb94",
+    "Sampling_based_Planning\\rrt_3D\\env3D.py": "c0d1db767dff6235919e6bc60e793d0f57799073b89f5fb4f95dc8c9b811f47f",
+    "Sampling_based_Planning\\rrt_3D\\extend_rrt3D.py": "09144471170666b2955bafc8d77e7dabda7a73c1b0dfaabc86153d0593207972",
+    "Sampling_based_Planning\\rrt_3D\\FMT_star3D.py": "eb3a201eed9604742e3bb0b66580bd8cd608e193c35830c625a049d9ef1d98af",
+    "Sampling_based_Planning\\rrt_3D\\informed_rrt_star3D.py": "05517494107e4d2dccfa079522f8e7219451300f9b9e6ab9b3e66760d944d2c8",
+    "Sampling_based_Planning\\rrt_3D\\plot_util3D.py": "8697d84141afd0dfd8355660af30ce1d05fd2bba675215e76d880243919d9e73",
+    "Sampling_based_Planning\\rrt_3D\\queue.py": "dfac7ddb285a76cb302f401ad56148b662427013bef565f805fdd4792eeaa0bb",
+    "Sampling_based_Planning\\rrt_3D\\rrt3D.py": "225c77b62561c2314d13dc69dc79d4cb69e228e91d11a502788367d5a4878c9f",
+    "Sampling_based_Planning\\rrt_3D\\rrt_connect3D.py": "a5648fb8be048bab448449034653860d0c4b84b2ce11359cad8eff2adc73ffab",
+    "Sampling_based_Planning\\rrt_3D\\rrt_star3D.py": "779d000d996d98c0cecf7203b3746b2957c51e8ca9586f38ec2a456d1fc90ced",
+    "Sampling_based_Planning\\rrt_3D\\rrt_star_smart3D.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Sampling_based_Planning\\rrt_3D\\utils3D.py": "8b81d2838075369e28885b240225ca4063118c0f4e825a7d426fc68fbf12374b",
+    "Search_based_Planning\\Search_2D\\Anytime_D_star.py": "e753dc668b1ed7af9c7907fb25137879481b26f67deb987a5fa90b2dd5434ec3",
+    "Search_based_Planning\\Search_2D\\ARAstar.py": "29d2d004e87900a888d3bf7065aa6f51a82a91ebd99b47e4e8637c5bc1f42da1",
+    "Search_based_Planning\\Search_2D\\Astar.py": "519d33de177648fcfecb1b0aa19523fdd959856f7479f319b8eb00b800b236ae",
+    "Search_based_Planning\\Search_2D\\Best_First.py": "dca7ebf709de1510f375538791f7428c915ce84be80d18f47e9cea63a9981856",
+    "Search_based_Planning\\Search_2D\\bfs.py": "c1e090d60baa24d4557c1ace7b078f6807c06987792ec30384650d91d9bea192",
+    "Search_based_Planning\\Search_2D\\Bidirectional_a_star.py": "35bbda4f588319edfd1a4fb406794963b848574aef4e6742520da29146ca7dc7",
+    "Search_based_Planning\\Search_2D\\dfs.py": "a01ef9364359d66c50d321d7ffb3c4deec6144905a077106e514abe60f966a98",
+    "Search_based_Planning\\Search_2D\\Dijkstra.py": "debf2e17820100e1f18b1a4417454f899e1a4263556b1d6db3ca09dbbb2b9f6a",
+    "Search_based_Planning\\Search_2D\\D_star.py": "b3705797224e7c02812f447f358cc7a4b97f54ebfc9fa01b2c0fbc541c9ac476",
+    "Search_based_Planning\\Search_2D\\D_star_Lite.py": "c643638c2079971311ede879a6c7de0346dbbeefa400b8ecf16b37bbc9b0eb49",
+    "Search_based_Planning\\Search_2D\\env.py": "87290f218cd1f3e797a24fb0e077215a6abe703b277437b1f6e8ebfbd252fa12",
+    "Search_based_Planning\\Search_2D\\LPAstar.py": "16983060c1f492b61913cd8aadbc731311d489fa763d3fe913bc3914312b1984",
+    "Search_based_Planning\\Search_2D\\LRTAstar.py": "11ed962f0e80cbb9bdfb87031429d4eb5518229a11de502211c80ee4d0b330d7",
+    "Search_based_Planning\\Search_2D\\plotting.py": "99b83d8a077a96ab4b0695345d037ce26d1943a26d3859a999d189ecc3acb2d0",
+    "Search_based_Planning\\Search_2D\\queue.py": "3f244ae00730e3d04e0e18834fdc375c7bb99fb58d87b6c40c7b3f95be0f28aa",
+    "Search_based_Planning\\Search_2D\\RTAAStar.py": "744873b2767e0e74123ccb03836c5dab217c4363e84a9cf9de71c238099d89c0",
+    "Search_based_Planning\\Search_3D\\Anytime_Dstar3D.py": "257a49cdf623de6998e5a240063af5d505b15905df5bc1f8574eee8bd6f53e1e",
+    "Search_based_Planning\\Search_3D\\Astar3D.py": "56bff3e1389f7114bcab41cefade87e479b83385faa9aa2f1ad2223687975e26",
+    "Search_based_Planning\\Search_3D\\bidirectional_Astar3D.py": "e5d74e75b3de2cb7f1e490471cae43a7da3d608d3010f42252228073fa6e8b04",
+    "Search_based_Planning\\Search_3D\\Dstar3D.py": "a2e710a9a9364e3bf58c1a68e192b1cb899abcbe5b28e250610c18c91d18c499",
+    "Search_based_Planning\\Search_3D\\DstarLite3D.py": "fae5728a043175643826c9ac376363f8a5cb7e5de1adc7a2c0d8a168ee4874ac",
+    "Search_based_Planning\\Search_3D\\env3D.py": "a04dbf7cc19b71db9848e82ce2a9504354677bb847d82eccc7f2744fe7681fdd",
+    "Search_based_Planning\\Search_3D\\LP_Astar3D.py": "ad5741ffa750e8f0e07f093fde09549973fbc905e4301df4676962d84acd45a7",
+    "Search_based_Planning\\Search_3D\\LRT_Astar3D.py": "eee6a0991c52da10f622fbf27097b653d1c4331990574d0491fefb7eac8c50c8",
+    "Search_based_Planning\\Search_3D\\plot_util3D.py": "d498eabe6eca4024def8a3324aa963c7a59b30162cd7971c5620187602660a48",
+    "Search_based_Planning\\Search_3D\\queue.py": "601ab590fc25dc6e32b01f43f609fc0b5a0d16048245b970632f60cafa6ae775",
+    "Search_based_Planning\\Search_3D\\RTA_Astar3D.py": "c7bd5ed3deb1460c14fc1afd0906177d43629ee5e4902fd704a028304f83ef4a",
+    "Search_based_Planning\\Search_3D\\utils3D.py": "5fb310d9d66a3dd5bafee649ab186e0de8ec2043a04b93e825d2f2cfeaf0a27b"
+  },
+  "input_sha256": {
+    "Assessment_09\\manifest.json": "ca8ac25fea53e67aaeb197003a1d551934675a1d17b520b623d2213fd7bc7f93",
+    "Assessment_09\\case_results.json": "ab58c3f9a46de9f480b7b5a01735695ce4e6f580ff26d5ad58aafca671ca64b1",
+    "Assessment_09\\paths_and_splines.json": "552380224e60df07b7a930d265e6c99ff28cd5f601fc326bcff9a90fd5a598f2",
+    "Assessment_10\\manifest.json": "af0ee5c512edbc5f12917b68fc7ffa73308066e8e81c91a9568d10be7966bda6",
+    "Assessment_10\\case_results.json": "b3789b9af0f2ebb29a96155ad9ccaf95c91ffd20e7d3512d1b4e475edb3f0a21",
+    "Assessment_10\\paths_and_splines.json": "405f4b0e479b31f63fd2ca23eb93f29ec1f2e71a357a9b46d11a397819bb72b4"
+  },
+  "timing_claims": false,
+  "cases": [
+    {
+      "id": "open_1",
+      "layout": "open",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 48.284271247461874,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/open_1"
+    },
+    {
+      "id": "open_2",
+      "layout": "open",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 40.0,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/open_2"
+    },
+    {
+      "id": "open_3",
+      "layout": "open",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 48.284271247461874,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/open_3"
+    },
+    {
+      "id": "open_4",
+      "layout": "open",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 40.0,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/open_4"
+    },
+    {
+      "id": "repository_1",
+      "layout": "repository",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 71.21320343559638,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/repository_1"
+    },
+    {
+      "id": "repository_2",
+      "layout": "repository",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 62.97056274847712,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/repository_2"
+    },
+    {
+      "id": "repository_3",
+      "layout": "repository",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 71.21320343559641,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/repository_3"
+    },
+    {
+      "id": "repository_4",
+      "layout": "repository",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 82.97056274847711,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/repository_4"
+    },
+    {
+      "id": "top_passage_1",
+      "layout": "top_passage",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 49.45584412271572,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/top_passage_1"
+    },
+    {
+      "id": "top_passage_2",
+      "layout": "top_passage",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 47.45584412271569,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/top_passage_2"
+    },
+    {
+      "id": "top_passage_3",
+      "layout": "top_passage",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 49.45584412271568,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/top_passage_3"
+    },
+    {
+      "id": "top_passage_4",
+      "layout": "top_passage",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 58.083261120685194,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/top_passage_4"
+    },
+    {
+      "id": "two_passages_1",
+      "layout": "two_passages",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 50.04163056034258,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/two_passages_1"
+    },
+    {
+      "id": "two_passages_2",
+      "layout": "two_passages",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 48.284271247461874,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/two_passages_2"
+    },
+    {
+      "id": "two_passages_3",
+      "layout": "two_passages",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 50.04163056034258,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/two_passages_3"
+    },
+    {
+      "id": "two_passages_4",
+      "layout": "two_passages",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 40.0,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/two_passages_4"
+    },
+    {
+      "id": "alternating_walls_1",
+      "layout": "alternating_walls",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 71.59797974644663,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/alternating_walls_1"
+    },
+    {
+      "id": "alternating_walls_2",
+      "layout": "alternating_walls",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 54.526911934581165,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/alternating_walls_2"
+    },
+    {
+      "id": "alternating_walls_3",
+      "layout": "alternating_walls",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 51.21320343559641,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/alternating_walls_3"
+    },
+    {
+      "id": "alternating_walls_4",
+      "layout": "alternating_walls",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 61.11269837220807,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/alternating_walls_4"
+    },
+    {
+      "id": "blocked_1",
+      "layout": "blocked",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/blocked_1"
+    },
+    {
+      "id": "blocked_2",
+      "layout": "blocked",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/blocked_2"
+    },
+    {
+      "id": "blocked_3",
+      "layout": "blocked",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/blocked_3"
+    },
+    {
+      "id": "blocked_4",
+      "layout": "blocked",
+      "group": "Assessment_09/development",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/blocked_4"
+    },
+    {
+      "id": "new_offset_gate_1",
+      "layout": "new_offset_gate",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 49.4558441227157,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_offset_gate_1"
+    },
+    {
+      "id": "new_offset_gate_2",
+      "layout": "new_offset_gate",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 44.97056274847712,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_offset_gate_2"
+    },
+    {
+      "id": "new_offset_gate_3",
+      "layout": "new_offset_gate",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 48.284271247461874,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_offset_gate_3"
+    },
+    {
+      "id": "new_offset_gate_4",
+      "layout": "new_offset_gate",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 54.42640687119282,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_offset_gate_4"
+    },
+    {
+      "id": "new_two_gates_1",
+      "layout": "new_two_gates",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 48.28427124746191,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_two_gates_1"
+    },
+    {
+      "id": "new_two_gates_2",
+      "layout": "new_two_gates",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 47.45584412271569,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_two_gates_2"
+    },
+    {
+      "id": "new_two_gates_3",
+      "layout": "new_two_gates",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 48.28427124746191,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_two_gates_3"
+    },
+    {
+      "id": "new_two_gates_4",
+      "layout": "new_two_gates",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 40.0,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_two_gates_4"
+    },
+    {
+      "id": "new_staggered_1",
+      "layout": "new_staggered",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": 63.35533905932735,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_staggered_1"
+    },
+    {
+      "id": "new_staggered_2",
+      "layout": "new_staggered",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": 47.4558441227157,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_staggered_2"
+    },
+    {
+      "id": "new_staggered_3",
+      "layout": "new_staggered",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 48.28427124746189,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_staggered_3"
+    },
+    {
+      "id": "new_staggered_4",
+      "layout": "new_staggered",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": 55.94112549695426,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_staggered_4"
+    },
+    {
+      "id": "new_sealed_1",
+      "layout": "new_sealed",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        25
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_sealed_1"
+    },
+    {
+      "id": "new_sealed_2",
+      "layout": "new_sealed",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        15
+      ],
+      "goal": [
+        45,
+        15
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_sealed_2"
+    },
+    {
+      "id": "new_sealed_3",
+      "layout": "new_sealed",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        25
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_sealed_3"
+    },
+    {
+      "id": "new_sealed_4",
+      "layout": "new_sealed",
+      "group": "Assessment_09/new_variations",
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        45,
+        5
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_09",
+      "key": "Assessment_09/new_sealed_4"
+    },
+    {
+      "id": "horizontal_left_1",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        17
+      ],
+      "goal": [
+        15,
+        16
+      ],
+      "oracle_cost_m": 23.414213562373096,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_1"
+    },
+    {
+      "id": "horizontal_left_2",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        31,
+        19
+      ],
+      "goal": [
+        9,
+        23
+      ],
+      "oracle_cost_m": 23.65685424949238,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_2"
+    },
+    {
+      "id": "horizontal_left_3",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        9,
+        19
+      ],
+      "goal": [
+        44,
+        12
+      ],
+      "oracle_cost_m": 37.89949493661165,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_3"
+    },
+    {
+      "id": "horizontal_left_4",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        43,
+        10
+      ],
+      "goal": [
+        17,
+        18
+      ],
+      "oracle_cost_m": 29.313708498984763,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_4"
+    },
+    {
+      "id": "horizontal_left_5",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        19,
+        6
+      ],
+      "goal": [
+        36,
+        25
+      ],
+      "oracle_cost_m": 33.071067811865476,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_5"
+    },
+    {
+      "id": "horizontal_left_6",
+      "layout": "horizontal_left",
+      "group": "Assessment_10/structured",
+      "start": [
+        13,
+        17
+      ],
+      "goal": [
+        36,
+        20
+      ],
+      "oracle_cost_m": 24.242640687119284,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_left_6"
+    },
+    {
+      "id": "horizontal_right_1",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        45,
+        25
+      ],
+      "goal": [
+        32,
+        9
+      ],
+      "oracle_cost_m": 53.14213562373094,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_1"
+    },
+    {
+      "id": "horizontal_right_2",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        32,
+        6
+      ],
+      "goal": [
+        9,
+        7
+      ],
+      "oracle_cost_m": 23.414213562373096,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_2"
+    },
+    {
+      "id": "horizontal_right_3",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        14,
+        6
+      ],
+      "goal": [
+        42,
+        10
+      ],
+      "oracle_cost_m": 29.65685424949238,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_3"
+    },
+    {
+      "id": "horizontal_right_4",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        43,
+        24
+      ],
+      "goal": [
+        16,
+        22
+      ],
+      "oracle_cost_m": 27.82842712474619,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_4"
+    },
+    {
+      "id": "horizontal_right_5",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        17,
+        18
+      ],
+      "goal": [
+        40,
+        6
+      ],
+      "oracle_cost_m": 29.142135623730955,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_5"
+    },
+    {
+      "id": "horizontal_right_6",
+      "layout": "horizontal_right",
+      "group": "Assessment_10/structured",
+      "start": [
+        45,
+        14
+      ],
+      "goal": [
+        21,
+        8
+      ],
+      "oracle_cost_m": 26.48528137423857,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/horizontal_right_6"
+    },
+    {
+      "id": "short_column_1",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        12,
+        17
+      ],
+      "goal": [
+        40,
+        22
+      ],
+      "oracle_cost_m": 32.071067811865476,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_1"
+    },
+    {
+      "id": "short_column_2",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        42,
+        25
+      ],
+      "goal": [
+        5,
+        15
+      ],
+      "oracle_cost_m": 41.14213562373094,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_2"
+    },
+    {
+      "id": "short_column_3",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        41,
+        16
+      ],
+      "goal": [
+        12,
+        10
+      ],
+      "oracle_cost_m": 33.97056274847714,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_3"
+    },
+    {
+      "id": "short_column_4",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        36,
+        9
+      ],
+      "goal": [
+        6,
+        13
+      ],
+      "oracle_cost_m": 33.31370849898477,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_4"
+    },
+    {
+      "id": "short_column_5",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        11,
+        6
+      ],
+      "goal": [
+        39,
+        15
+      ],
+      "oracle_cost_m": 31.727922061357862,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_5"
+    },
+    {
+      "id": "short_column_6",
+      "layout": "short_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        25,
+        6
+      ],
+      "goal": [
+        8,
+        24
+      ],
+      "oracle_cost_m": 29.727922061357862,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/short_column_6"
+    },
+    {
+      "id": "twin_islands_1",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        42,
+        25
+      ],
+      "goal": [
+        8,
+        21
+      ],
+      "oracle_cost_m": 35.656854249492376,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_1"
+    },
+    {
+      "id": "twin_islands_2",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        44,
+        16
+      ],
+      "goal": [
+        8,
+        16
+      ],
+      "oracle_cost_m": 41.79898987322333,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_2"
+    },
+    {
+      "id": "twin_islands_3",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        40,
+        10
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "oracle_cost_m": 29.142135623730955,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_3"
+    },
+    {
+      "id": "twin_islands_4",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        44,
+        10
+      ],
+      "goal": [
+        7,
+        14
+      ],
+      "oracle_cost_m": 41.14213562373093,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_4"
+    },
+    {
+      "id": "twin_islands_5",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        42,
+        14
+      ],
+      "goal": [
+        20,
+        7
+      ],
+      "oracle_cost_m": 24.899494936611667,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_5"
+    },
+    {
+      "id": "twin_islands_6",
+      "layout": "twin_islands",
+      "group": "Assessment_10/structured",
+      "start": [
+        7,
+        11
+      ],
+      "goal": [
+        41,
+        6
+      ],
+      "oracle_cost_m": 36.071067811865476,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/twin_islands_6"
+    },
+    {
+      "id": "elbow_1",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        19,
+        20
+      ],
+      "goal": [
+        40,
+        25
+      ],
+      "oracle_cost_m": 24.242640687119284,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_1"
+    },
+    {
+      "id": "elbow_2",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        5,
+        10
+      ],
+      "goal": [
+        38,
+        25
+      ],
+      "oracle_cost_m": 39.213203435596434,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_2"
+    },
+    {
+      "id": "elbow_3",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        8,
+        25
+      ],
+      "goal": [
+        39,
+        7
+      ],
+      "oracle_cost_m": 42.798989873223334,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_3"
+    },
+    {
+      "id": "elbow_4",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        9,
+        8
+      ],
+      "goal": [
+        41,
+        17
+      ],
+      "oracle_cost_m": 42.656854249492376,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_4"
+    },
+    {
+      "id": "elbow_5",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        24
+      ],
+      "goal": [
+        10,
+        17
+      ],
+      "oracle_cost_m": 31.727922061357862,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_5"
+    },
+    {
+      "id": "elbow_6",
+      "layout": "elbow",
+      "group": "Assessment_10/structured",
+      "start": [
+        16,
+        25
+      ],
+      "goal": [
+        35,
+        18
+      ],
+      "oracle_cost_m": 21.89949493661167,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/elbow_6"
+    },
+    {
+      "id": "open_u_1",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        10,
+        15
+      ],
+      "goal": [
+        43,
+        11
+      ],
+      "oracle_cost_m": 41.38477631085022,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_1"
+    },
+    {
+      "id": "open_u_2",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        14,
+        19
+      ],
+      "goal": [
+        37,
+        5
+      ],
+      "oracle_cost_m": 35.24264068711929,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_2"
+    },
+    {
+      "id": "open_u_3",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        13,
+        25
+      ],
+      "goal": [
+        36,
+        25
+      ],
+      "oracle_cost_m": 23.0,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_3"
+    },
+    {
+      "id": "open_u_4",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        44,
+        7
+      ],
+      "goal": [
+        6,
+        22
+      ],
+      "oracle_cost_m": 49.384776310850214,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_4"
+    },
+    {
+      "id": "open_u_5",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        23
+      ],
+      "goal": [
+        10,
+        22
+      ],
+      "oracle_cost_m": 30.656854249492383,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_5"
+    },
+    {
+      "id": "open_u_6",
+      "layout": "open_u",
+      "group": "Assessment_10/structured",
+      "start": [
+        44,
+        5
+      ],
+      "goal": [
+        9,
+        25
+      ],
+      "oracle_cost_m": 50.313708498984745,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/open_u_6"
+    },
+    {
+      "id": "offset_bars_1",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        34,
+        5
+      ],
+      "goal": [
+        13,
+        23
+      ],
+      "oracle_cost_m": 28.45584412271572,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_1"
+    },
+    {
+      "id": "offset_bars_2",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        21,
+        5
+      ],
+      "goal": [
+        40,
+        25
+      ],
+      "oracle_cost_m": 33.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_2"
+    },
+    {
+      "id": "offset_bars_3",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        13,
+        21
+      ],
+      "goal": [
+        33,
+        25
+      ],
+      "oracle_cost_m": 21.65685424949238,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_3"
+    },
+    {
+      "id": "offset_bars_4",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        41,
+        5
+      ],
+      "goal": [
+        8,
+        5
+      ],
+      "oracle_cost_m": 33.0,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_4"
+    },
+    {
+      "id": "offset_bars_5",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        9,
+        5
+      ],
+      "goal": [
+        28,
+        22
+      ],
+      "oracle_cost_m": 31.313708498984763,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_5"
+    },
+    {
+      "id": "offset_bars_6",
+      "layout": "offset_bars",
+      "group": "Assessment_10/structured",
+      "start": [
+        8,
+        18
+      ],
+      "goal": [
+        29,
+        12
+      ],
+      "oracle_cost_m": 23.485281374238575,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/offset_bars_6"
+    },
+    {
+      "id": "sealed_horizontal_1",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        37,
+        21
+      ],
+      "goal": [
+        20,
+        6
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_1"
+    },
+    {
+      "id": "sealed_horizontal_2",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        18,
+        23
+      ],
+      "goal": [
+        34,
+        9
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_2"
+    },
+    {
+      "id": "sealed_horizontal_3",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        15,
+        24
+      ],
+      "goal": [
+        28,
+        8
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_3"
+    },
+    {
+      "id": "sealed_horizontal_4",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        24,
+        7
+      ],
+      "goal": [
+        40,
+        21
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_4"
+    },
+    {
+      "id": "sealed_horizontal_5",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        41,
+        6
+      ],
+      "goal": [
+        15,
+        23
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_5"
+    },
+    {
+      "id": "sealed_horizontal_6",
+      "layout": "sealed_horizontal",
+      "group": "Assessment_10/structured",
+      "start": [
+        20,
+        25
+      ],
+      "goal": [
+        35,
+        6
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_horizontal_6"
+    },
+    {
+      "id": "sealed_column_1",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        17
+      ],
+      "goal": [
+        10,
+        15
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_1"
+    },
+    {
+      "id": "sealed_column_2",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        9,
+        8
+      ],
+      "goal": [
+        43,
+        7
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_2"
+    },
+    {
+      "id": "sealed_column_3",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        9,
+        18
+      ],
+      "goal": [
+        44,
+        22
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_3"
+    },
+    {
+      "id": "sealed_column_4",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        6,
+        8
+      ],
+      "goal": [
+        24,
+        22
+      ],
+      "oracle_cost_m": 23.798989873223338,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_4"
+    },
+    {
+      "id": "sealed_column_5",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        21
+      ],
+      "goal": [
+        21,
+        10
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_5"
+    },
+    {
+      "id": "sealed_column_6",
+      "layout": "sealed_column",
+      "group": "Assessment_10/structured",
+      "start": [
+        38,
+        16
+      ],
+      "goal": [
+        12,
+        15
+      ],
+      "oracle_cost_m": null,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/sealed_column_6"
+    },
+    {
+      "id": "scatter_171_1",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        45,
+        25
+      ],
+      "goal": [
+        6,
+        23
+      ],
+      "oracle_cost_m": 39.828427124746185,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_1"
+    },
+    {
+      "id": "scatter_171_2",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        39,
+        8
+      ],
+      "goal": [
+        18,
+        23
+      ],
+      "oracle_cost_m": 33.071067811865476,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_2"
+    },
+    {
+      "id": "scatter_171_3",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        23,
+        19
+      ],
+      "goal": [
+        43,
+        8
+      ],
+      "oracle_cost_m": 29.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_3"
+    },
+    {
+      "id": "scatter_171_4",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        20,
+        20
+      ],
+      "goal": [
+        44,
+        6
+      ],
+      "oracle_cost_m": 34.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_4"
+    },
+    {
+      "id": "scatter_171_5",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        33,
+        6
+      ],
+      "goal": [
+        12,
+        7
+      ],
+      "oracle_cost_m": 21.414213562373096,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_5"
+    },
+    {
+      "id": "scatter_171_6",
+      "layout": "scatter_171",
+      "group": "Assessment_10/generated",
+      "start": [
+        45,
+        13
+      ],
+      "goal": [
+        7,
+        24
+      ],
+      "oracle_cost_m": 42.55634918610404,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_171_6"
+    },
+    {
+      "id": "scatter_389_1",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        40,
+        15
+      ],
+      "goal": [
+        18,
+        25
+      ],
+      "oracle_cost_m": 33.31370849898476,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_1"
+    },
+    {
+      "id": "scatter_389_2",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        25,
+        8
+      ],
+      "goal": [
+        41,
+        20
+      ],
+      "oracle_cost_m": 22.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_2"
+    },
+    {
+      "id": "scatter_389_3",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        18,
+        20
+      ],
+      "goal": [
+        41,
+        8
+      ],
+      "oracle_cost_m": 29.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_3"
+    },
+    {
+      "id": "scatter_389_4",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        23,
+        23
+      ],
+      "goal": [
+        7,
+        10
+      ],
+      "oracle_cost_m": 21.384776310850242,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_4"
+    },
+    {
+      "id": "scatter_389_5",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        14,
+        19
+      ],
+      "goal": [
+        35,
+        10
+      ],
+      "oracle_cost_m": 24.72792206135786,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_5"
+    },
+    {
+      "id": "scatter_389_6",
+      "layout": "scatter_389",
+      "group": "Assessment_10/generated",
+      "start": [
+        6,
+        14
+      ],
+      "goal": [
+        43,
+        7
+      ],
+      "oracle_cost_m": 39.89949493661165,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_389_6"
+    },
+    {
+      "id": "scatter_641_1",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        34,
+        12
+      ],
+      "goal": [
+        10,
+        18
+      ],
+      "oracle_cost_m": 26.48528137423857,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_1"
+    },
+    {
+      "id": "scatter_641_2",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        44,
+        22
+      ],
+      "goal": [
+        16,
+        23
+      ],
+      "oracle_cost_m": 34.21320343559643,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_2"
+    },
+    {
+      "id": "scatter_641_3",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        12,
+        16
+      ],
+      "goal": [
+        39,
+        17
+      ],
+      "oracle_cost_m": 28.242640687119287,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_3"
+    },
+    {
+      "id": "scatter_641_4",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        28,
+        15
+      ],
+      "goal": [
+        6,
+        7
+      ],
+      "oracle_cost_m": 25.313708498984763,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_4"
+    },
+    {
+      "id": "scatter_641_5",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        8,
+        24
+      ],
+      "goal": [
+        45,
+        11
+      ],
+      "oracle_cost_m": 42.38477631085023,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_5"
+    },
+    {
+      "id": "scatter_641_6",
+      "layout": "scatter_641",
+      "group": "Assessment_10/generated",
+      "start": [
+        10,
+        22
+      ],
+      "goal": [
+        45,
+        13
+      ],
+      "oracle_cost_m": 38.72792206135785,
+      "assessment": "Assessment_10",
+      "key": "Assessment_10/scatter_641_6"
+    }
+  ]
+}

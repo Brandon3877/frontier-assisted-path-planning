@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "cached_connections",
+    "method": "endpoint",
+    "time_ratio": 1.0,
+    "expansion_change_percent": 0.0
+  },
+  {
+    "mode": "cached_connections",
+    "method": "frontier_geometry",
+    "time_ratio": 11.289138965211844,
+    "expansion_change_percent": 66.21303323737241
+  },
+  {
+    "mode": "cached_connections",
+    "method": "frontier_g",
+    "time_ratio": 13.19723307113498,
+    "expansion_change_percent": 66.54453458954899
+  },
+  {
+    "mode": "on_demand_checks",
+    "method": "endpoint",
+    "time_ratio": 1.0,
+    "expansion_change_percent": 0.0
+  },
+  {
+    "mode": "on_demand_checks",
+    "method": "frontier_geometry",
+    "time_ratio": 1.4571646416872814,
+    "expansion_change_percent": 66.21303323737241
+  },
+  {
+    "mode": "on_demand_checks",
+    "method": "frontier_g",
+    "time_ratio": 1.5037070136093245,
+    "expansion_change_percent": 66.54453458954899
+  }
+]

@@ -1,0 +1,19 @@
+test_invalid_grid_route_cannot_be_used_as_fallback (test_circle_planner.GeometryTests) ... ok
+test_parallel_segment_and_corner_distances (test_circle_planner.GeometryTests) ... ok
+test_safe_full_curve_is_accepted (test_circle_planner.GeometryTests) ... ok
+test_segment_crossing_obstacle_with_clear_endpoints (test_circle_planner.GeometryTests) ... ok
+test_subdivision_accepts_safe_curve_with_loose_initial_box (test_circle_planner.GeometryTests) ... ok
+test_tangent_is_not_given_numerical_guard (test_circle_planner.GeometryTests) ... ok
+test_uncertified_curve_is_rejected (test_circle_planner.GeometryTests) ... ok
+test_unsafe_curve_is_rejected_and_grid_route_retained (test_circle_planner.GeometryTests) ... ok
+test_disconnected_map_reports_no_path (test_circle_planner.PlannerTests) ... ok
+test_metric_scale_changes_exclusion_distance (test_circle_planner.PlannerTests) ... ok
+test_robot_parameters_and_units (test_circle_planner.PlannerTests) ... ok
+test_same_start_and_goal (test_circle_planner.PlannerTests) ... ok
+test_start_with_insufficient_clearance_rejected (test_circle_planner.PlannerTests) ... ok
+test_stock_map_and_upstream_curve_agree (test_circle_planner.PlannerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.007s
+
+OK

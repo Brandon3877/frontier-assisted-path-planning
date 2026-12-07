@@ -1,0 +1,7 @@
+{
+  "length_m": 5.0,
+  "width_m": 2.5,
+  "clearance_m": 1.25,
+  "metres_per_grid_unit": 1.0,
+  "numeric_guard_m": 1e-07
+}
